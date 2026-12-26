@@ -26,5 +26,8 @@
   },
   "overrides": {
     "domutils": "^4.1.2"
+  },
+  "engines": {
+    "node": "22.x"
   }
 }
